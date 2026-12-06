@@ -2,7 +2,7 @@
 
 # Musfique Patwary
 
-**Backend-focused Full-Stack Developer** · Dhaka, Bangladesh
+**Full-Stack Developer** · Dhaka, Bangladesh
 
 I build TypeScript APIs and Next.js apps, with a focus on booking systems, payments, and background jobs.
 
