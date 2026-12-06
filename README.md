@@ -6,9 +6,9 @@
 
 [Portfolio](https://musfique-patwary.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/musfiquepatwary)
 
-[![Dark glass profile card showing a snapshot of my GitHub contributions](./assets/profile-glass.png) ](https://github.com/users/Musfique55/contributions)
-
 </div>
+
+![Dark glass dashboard with contribution heat map and GitHub stats](./assets/profile-glass.png)
 
 ## Featured projects
 
